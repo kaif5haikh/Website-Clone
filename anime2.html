@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding:0;
+        }
+        .con{
+            background-color: greenyellow;
+        }
+        .box{
+            position: relative;
+            background-color: green;
+            height: 250px;
+            width: 250px;
+            animation-name: n1;
+            animation-duration: 2s;
+            animation-iteration-count:infinite;
+            animation-timing-function: ease-in;
+            /* animation:animation-name animation-duration animation-timing-function animation-delay animation-iteration-count animation-fill-mode */
+        }
+        @keyframes n1{
+            0%{
+                top:0px;
+                left:0px;
+            }
+            25%{
+                top:0px;
+                left:250px;
+            }
+            75%{
+                top:250px;
+                left:250px;
+            }
+            85%{
+                top:250px;
+                left:0px;
+            }
+            100%{
+                top:0px;
+                left:0px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="con">
+        <div class="box">
+            box1
+        </div>
+    </div>
+</body>
+</html>
